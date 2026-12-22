@@ -42,3 +42,21 @@
    - 마스터 인장 작도, 안전 여백(1X), 컬러 배색(60-30-10), 타이포그래피 스케일, 매체별 최소 규격
 3. **[그래픽 모티프 시스템 (Brand Motif System)](./docs/BRAND_MOTIF_SYSTEM.md)**:
    - Sail Arc(흐름), Seed Orbit(집중), Axis Frame(구조) 3대 모티프 규격
+
+---
+
+## 🖨️ Stage 2 브랜드 에셋 & 터치포인트 파이프라인
+
+- **정규 인장 & 락업 벡터**: `assets/svg/brand/seals/` (`master-seal-light.svg`, `pilot-option2-classic-woodcut.svg`, `lockup-horizontal-light.svg`)
+- **우드컷 보태니컬 에칭 모티프 (`currentColor`)**: `assets/svg/motifs/woodcut/` (`garden-botanical-etching.svg`, `motif-sprout.svg`, `motif-clock.svg`, `motif-pappus.svg`)
+- **촉각적 프린트 터치포인트 플레이트 (`1600×1200 PNG`)**: `assets/png/touchpoints/`
+  - `touchpoint-a-stationery-suite.png` — 350gsm 코튼 스테이셔너리 & 블라인드 디보싱 인장 스위트 (중립 스튜디오 정체성, 개인 연락처 0%)
+  - `touchpoint-b-botanical-packaging.png` — 포레스트 북클로스 아카이브 슬립케이스, 코튼 벨리밴드 & 다이컷 행택 패키징
+- **99designs 지원서 쇼케이스 시트 6점 (`1200×1500 PNG`)**: `assets/png/99designs-application/` (`01`~`05` Dec 2026 실서비스 + `06` 업그레이드된 아이덴티티/우드컷 모티프/터치포인트 통합 시트)
+
+### 재생성 및 검증
+
+```bash
+python3 scripts/build_brand_touchpoints.py
+python3 scripts/verify_stage2.py
+```

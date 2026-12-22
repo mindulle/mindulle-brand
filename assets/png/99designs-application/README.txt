@@ -1,40 +1,55 @@
-99designs 지원서 작품 샘플 6점 (1200×1500 PNG)
+99designs Designer Application Showcase — 6 Work Samples (1200×1500 PNG, Dec 2026)
 
-업로드 순서 = 파일 번호 순서
+Upload order = file number order.
+Compliance: Zero personal email, phone number, personal name, QR code, or external URL
+inside all 6 images and submission descriptions.
 
-01-portfolio-webgl.png
-  Title: Mindulle Atelier — WebGL Portfolio
-  Description: A scroll-driven 3D portfolio built with Three.js. Four acts — threshold, rain,
-  dandelion, release — each a low-poly scene with its own light and ambience. Korean editorial
-  typography sits over the WebGL canvas while scroll drives the camera.
+01-atelier-monolith-cinema.png
+  Category: Web & App Design / Portfolio & Editorial Web
+  Title: Mindulle Atelier — 2D Editorial Monolith & Curtain Index
+  Description: An interactive four-act editorial portfolio designed for 60fps 2D motion
+  without heavy WebGL overhead. Full-bleed dark-mode acts transition through pointer depth
+  parallax, elastic wheel physics, kinetic headline reveals, and a keyboard-accessible curtain
+  index showcasing live product plates across desktop (1440px) and mobile (390px) viewports.
 
-02-blog-editorial.png
-  Title: Mindulle Garden — Editorial Blog
-  Description: An editorial system for a personal blog. Masthead, volume markers and a two-column
-  dispatch grid share one type scale; posts are generated from MDX so hierarchy cannot drift
-  between articles.
+02-design-system-specimen.png
+  Category: Web & App Design / Design System & UI Architecture
+  Title: Mindulle Specimen — W3C DTCG Token & UI Component System
+  Description: A typographic specimen and production design system unifying Figma Variables,
+  302 canonical W3C DTCG design tokens, and 22 interactive React UI plates. Built around a
+  crisp 2px structural stem, 4px weathered radius, flat border elevation without drop shadows,
+  and dual paper-light and night editions.
 
-03-packaging-label.png
-  Title: Sonagi Tea — Print-Ready Label
-  Description: Label system for a Korean green tea. Front and side panels are defined as a data
-  contract and rendered with 3mm bleed, CMYK separation, crop marks and a reserved barcode quiet
-  zone — press-ready without a redesign loop.
+03-garden-editorial-web.png
+  Category: Web & App Design / Editorial & Publishing Web
+  Title: Mindulle Garden — Bilingual Broadsheet Web Archive
+  Description: A bilingual editorial publishing platform pairing an English technical audit
+  index with long-form Korean typography. Uses a disciplined 12-column broadsheet grid, 2px
+  hairline rules, drop-cap leads, and paper-light / night-ink reading themes designed for
+  effortless long-form scanning.
 
-04-identity-system.png
-  Title: Sonagi — Identity System
-  Description: A quiet identity built on one mark and a single terracotta accent. Logo
-  construction, colour and type are set as eight plates with clear space and minimum size defined
-  for print, app icon and signage.
+04-factcheck-workbench-ui.png
+  Category: Web & App Design / SaaS & Productivity Product UI
+  Title: Fact-Check Workbench — Quiet-Depth Verification UI
+  Description: A high-density, zero-AI primary-source verification workspace redesigned for
+  rapid cross-checking. Features calm neutral surfaces, flat 1px borders, a single amber
+  primary CTA (#9E5A03), collapsed multi-API status badges with dot indicators, and a
+  real-time deterministic text-metrics panel.
 
-05-design-tokens.png
-  Title: Design Tokens — Two Themes, One Contract
-  Description: Eight primitive scales and two semantic themes compiled from one JSON source to CSS
-  variables and Figma Variables. Design and code read the same contract.
+05-maumgyeol-wellness-web.png
+  Category: Web & App Design / Healthcare & Local Service Redesign
+  Title: Maumgyeol — Warm Daylight Wellness Clinic Responsive Web
+  Description: A client-bespoke responsive website for a private counseling clinic, shifting
+  intentionally from dark editorial styling to warm cream surfaces, deep forest green
+  (#2F483B), terracotta accents (#B66A55), an arched daylight interior hero, and calm 390px
+  mobile flows designed to ease first-visit anxiety.
 
-06-studio-collateral.png
-  Title: Studio Collateral — Cross-Format Typography
-  Description: Banner system for X, LinkedIn and 99designs. Wordmark, rule and accent hold their
-  place while the ratio shifts from 3:1 to 6.2:1.
+06-mindulle-identity-motifs.png
+  Category: Logo & Brand Identity / Identity System, Botanical Motifs & Print Touchpoints
+  Title: Mindulle Studio — Vector Seals, Woodcut Motifs & Tactile Print Suite
+  Description: A cohesive brand identity built on a 2px structural stem and single-ink
+  woodcut dandelion etchings (sprout, clock, and drifting pappus). Presents circular master
+  and classic woodcut seals, a horizontal wordmark lockup, blind-debossed 350 gsm cotton
+  stationery, and a forest bookcloth archival slipcase packaging system.
 
-규격: 1200×1500 · PNG · 각 1MB 이하 (99designs 한도 10MB)
-Campaign/category: 01·02 Web, 03 Packaging, 04 Brand identity, 05 Design system, 06 Brand collateral
+Spec: 1200×1500 · PNG · <= 10 MB per sheet
