@@ -1,52 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" width="360" height="64" fill="none">
-  <!-- Mindulle Atelier Master Horizontal Lockup (Direction A: Floating Pappus Seed) -->
+  <!-- Mindulle Master Horizontal Lockup — Option 1: THE SINGLE SEED -->
   <style>
     :root {
       --ink-primary: #161616;
       --ink-secondary: #57534E;
       --divider-color: #D6D3CD;
-      --gold-core: #D97706;
+      --seed-color: #B4690E;
+      --echo-opacity: 0.52;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --ink-primary: #F7EEEC;
+        --ink-primary: #F5F0E6;
         --ink-secondary: #A8A29E;
         --divider-color: #383431;
-        --gold-core: #F59E0B;
+        --seed-color: #FFC852;
+        --echo-opacity: 0.48;
       }
     }
-    .text-main { fill: var(--ink-primary); font-family: "Cormorant Garamond", Georgia, serif; font-size: 20px; font-weight: 700; letter-spacing: 0.28em; }
-    .text-sub { fill: var(--ink-secondary); font-family: "JetBrains Mono", monospace; font-size: 8.5px; font-weight: 600; letter-spacing: 0.18em; }
-    .divider { stroke: var(--divider-color); stroke-width: 1.5px; }
-    .plume { stroke: var(--ink-primary); }
-    .stem { stroke: var(--ink-primary); }
-    .seed { fill: var(--gold-core); }
+    .mark-ink { stroke: var(--ink-primary); }
+    .mark-echo { stroke: var(--ink-primary); opacity: var(--echo-opacity); }
+    .mark-seed { fill: var(--seed-color); }
+    .divider { stroke: var(--divider-color); stroke-width: 1.25px; }
+    .text-main {
+      fill: var(--ink-primary);
+      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: 700;
+      letter-spacing: 0.34em;
+    }
+    .text-sub {
+      fill: var(--ink-secondary);
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+    }
   </style>
 
-  <!-- 1. Left Symbol: Floating Pappus Seed (48x48 box, offset (8, 8)) -->
-  <g transform="translate(8, 8)">
-    <!-- Parachute Plumes (5 ribs) -->
-    <line x1="24" y1="21" x2="24" y2="7" stroke-width="2" stroke-linecap="round" class="plume" />
-    <line x1="24" y1="21" x2="16.5" y2="9" stroke-width="2" stroke-linecap="round" class="plume" />
-    <line x1="24" y1="21" x2="31.5" y2="9" stroke-width="2" stroke-linecap="round" class="plume" />
-    <line x1="24" y1="21" x2="10" y2="14" stroke-width="1.5" stroke-linecap="round" class="plume" />
-    <line x1="24" y1="21" x2="38" y2="14" stroke-width="1.5" stroke-linecap="round" class="plume" />
-    <!-- Curved Wind Canopy -->
-    <path d="M 10 14 Q 24 5 38 14" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="1.5 2" class="plume" opacity="0.65" />
-    <!-- Vertex Node -->
-    <circle cx="24" cy="21" r="1.5" class="seed" />
-    <!-- 2px Stalk Stem -->
-    <line x1="24" y1="21" x2="24" y2="34" stroke-width="2" stroke-linecap="round" class="stem" />
-    <!-- Teardrop Seed Core -->
-    <path d="M 24 33.5 C 21.8 35.8, 21.8 40, 24 42 C 26.2 40, 26.2 35.8, 24 33.5 Z" class="seed" />
+  <!-- 1. Left Symbol: THE SINGLE SEED -->
+  <g transform="translate(36, 33) scale(0.78)">
+    <path d="M -22 -16 A 24 24 0 0 1 22 -16" stroke-width="2.5" stroke-linecap="round" class="mark-ink" />
+    <path d="M -12 -6 A 14 14 0 0 1 12 -6" stroke-width="1.6" stroke-linecap="round" class="mark-echo" />
+    <line x1="0" y1="-22" x2="0" y2="18" stroke-width="2.5" stroke-linecap="round" class="mark-ink" />
+    <circle cx="0" cy="25" r="4.5" class="mark-seed" />
   </g>
 
-  <!-- 2. Vertical Divider (x=72, y=14 to y=50) -->
-  <line x1="72" y1="14" x2="72" y2="50" class="divider" />
+  <!-- 2. Architectural Vertical Hairline Divider -->
+  <line x1="74" y1="13" x2="74" y2="51" class="divider" />
 
-  <!-- 3. Typography Stack -->
-  <!-- Main Title: MINDULLE -->
-  <text x="88" y="32" class="text-main">M I N D U L L E</text>
-  <!-- Subtitle: ATELIER • EST. 2026 -->
-  <text x="89" y="47" class="text-sub">ATELIER &amp; GARDEN • EST. 2026</text>
+  <!-- 3. Editorial Typography Stack -->
+  <text x="94" y="31" class="text-main">MINDULLE</text>
+  <text x="95" y="48" class="text-sub">ATELIER &amp; GARDEN · EST. 2026</text>
 </svg>

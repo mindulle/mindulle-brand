@@ -1,44 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160" fill="none">
+  <!-- Mindulle Seal Horizontal Lockup (Light) — Option 1 + Option 2 Open Dial Harmony -->
   <defs>
     <style>
-      .sail-title { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 42px; letter-spacing: 0.16em; fill: #1c1514; }
-      .sail-sub { font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 12px; letter-spacing: 0.24em; fill: #9a3412; }
+      .seal-lockup-title {
+        font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+        font-weight: 700;
+        font-size: 42px;
+        letter-spacing: 0.16em;
+        fill: #161616;
+      }
+      .seal-lockup-sub {
+        font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-weight: 600;
+        font-size: 12px;
+        letter-spacing: 0.24em;
+        fill: #B4690E;
+      }
     </style>
   </defs>
 
-  <rect width="840" height="160" rx="8" fill="#faf8f5" stroke="#1c1514" stroke-width="2" />
+  <!-- Warm Paper Card Base -->
+  <rect width="840" height="160" rx="8" fill="#FBF9F5" stroke="#161616" stroke-width="2" />
 
-  <!-- Left: Asymmetrical Sail Symbol (Scaled at left) -->
-  <g transform="translate(85, 82) scale(0.62)">
-    <!-- Seed Origin Pod -->
-    <path d="M -16,72 C -24,58 -22,44 -14,38 C -6,44 -2,58 -16,72 Z" fill="#d97706" stroke="#9a3412" stroke-width="1.2" />
-    <circle cx="-14" cy="52" r="2" fill="#ffffff" />
-
-    <!-- The Main Mast -->
-    <path d="M -14,38 C -2,12 14,-25 8,-85" stroke="#1c1514" stroke-width="3" stroke-linecap="round" />
-
-    <!-- Primary Main Sail -->
-    <path d="M -4,22 C -42,5 -75,-15 -85,-55 C -65,-46 -35,-42 3,-45 Z" 
-          stroke="#1c1514" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="#1c1514" fill-opacity="0.04" />
-    <path d="M -9,12 C -32,-6 -55,-20 -66,-42" stroke="#d97706" stroke-width="2" stroke-linecap="round" />
-
-    <!-- Top Jib Sail -->
-    <path d="M 3,-24 C -22,-40 -44,-58 -52,-88 C -38,-80 -18,-74 7,-72 Z" 
-          stroke="#1c1514" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="#1c1514" fill-opacity="0.04" />
-
-    <!-- Apex Lift Core -->
-    <circle cx="8" cy="-85" r="4.5" fill="#d97706" />
-    <circle cx="6" cy="-87" r="1.5" fill="#ffffff" />
+  <!-- Left Emblem: Option 1 (THE SINGLE SEED) inside Option 2 (OPEN DIAL) -->
+  <g transform="translate(88, 80)">
+    <!-- Open Precision Hairline Ring (r=46, gap at -45 deg) -->
+    <path d="M 38.14 -25.72 A 46 46 0 1 1 25.72 -38.14" stroke="#161616" stroke-width="1.35" stroke-linecap="round" />
+    <!-- 7 Restrained Obsidian Dial Axes -->
+    <g stroke="#161616" stroke-width="1.6" stroke-linecap="round">
+      <line x1="0" y1="-35" x2="0" y2="-43" />
+      <line x1="35" y1="0" x2="43" y2="0" />
+      <line x1="24.75" y1="24.75" x2="30.41" y2="30.41" />
+      <line x1="0" y1="35" x2="0" y2="43" />
+      <line x1="-24.75" y1="24.75" x2="-30.41" y2="30.41" />
+      <line x1="-35" y1="0" x2="-43" y2="0" />
+      <line x1="-24.75" y1="-24.75" x2="-30.41" y2="-30.41" />
+    </g>
+    <!-- 8th Escaping Burnished Amber Axis (-45 deg) -->
+    <line x1="24.75" y1="-24.75" x2="35.36" y2="-35.36" stroke="#B4690E" stroke-width="2" stroke-linecap="round" />
+    <circle cx="38.89" cy="-38.89" r="2.4" fill="#B4690E" />
+    <!-- Centered Option 1 Mark -->
+    <g transform="translate(0, 1) scale(0.76)">
+      <path d="M -22 -16 A 24 24 0 0 1 22 -16" stroke="#161616" stroke-width="2.5" stroke-linecap="round" />
+      <path d="M -12 -6 A 14 14 0 0 1 12 -6" stroke="#161616" stroke-width="1.5" stroke-linecap="round" opacity="0.52" />
+      <line x1="0" y1="-22" x2="0" y2="18" stroke="#161616" stroke-width="2.5" stroke-linecap="round" />
+      <circle cx="0" cy="25" r="4.5" fill="#B4690E" />
+    </g>
   </g>
 
-  <!-- 2px Divider Line -->
-  <line x1="165" y1="36" x2="165" y2="124" stroke="#1c1514" stroke-width="2" />
+  <!-- Architectural Vertical Divider -->
+  <line x1="168" y1="36" x2="168" y2="124" stroke="#161616" stroke-width="1.5" />
 
   <!-- Wordmark Suite -->
-  <text x="195" y="80" class="sail-title">
-    MINDULLE <tspan fill="#b45309">STUDIO</tspan>
-  </text>
-  <text x="198" y="110" class="sail-sub">
-    • SOUL &amp; HARNESS • EST. 2026 •
-  </text>
+  <text x="202" y="82" class="seal-lockup-title">MINDULLE <tspan fill="#B4690E">STUDIO</tspan></text>
+  <text x="204" y="112" class="seal-lockup-sub">ATELIER &amp; GARDEN · EST. 2026</text>
 </svg>
