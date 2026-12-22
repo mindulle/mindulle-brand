@@ -1,51 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
-  <!-- Mindulle Responsive Favicon 64 (Direction A: Floating Pappus Seed) -->
+  <!-- Mindulle Responsive Favicon 64 — Option 1: THE SINGLE SEED -->
   <style>
     :root {
-      --stem-color: #161616;
-      --seed-color: #D97706;
-      --plume-color: #161616;
-      --accent-color: #D97706;
-      --halo-color: rgba(217, 119, 6, 0.12);
+      --ink: #161616;
+      --seed: #B4690E;
+      --echo-opacity: 0.52;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --stem-color: #F7EEEC;
-        --seed-color: #F59E0B;
-        --plume-color: #F7EEEC;
-        --accent-color: #FBBF24;
-        --halo-color: rgba(245, 158, 11, 0.16);
+        --ink: #F5F0E6;
+        --seed: #FFC852;
+        --echo-opacity: 0.48;
       }
     }
-    .stem { stroke: var(--stem-color); }
-    .seed { fill: var(--seed-color); }
-    .plume { stroke: var(--plume-color); }
-    .accent { fill: var(--accent-color); }
-    .halo { fill: var(--halo-color); }
+    .mark-ink { stroke: var(--ink); stroke-width: 2.4; }
+    .mark-echo { stroke: var(--ink); stroke-width: 1.5; opacity: var(--echo-opacity); }
+    .mark-seed { fill: var(--seed); }
+    @media (max-width: 36px) {
+      .mark-ink { stroke-width: 3.8; }
+      .mark-echo { display: none; }
+    }
   </style>
 
-  <!-- 1. Soft Gold Aura behind parachute canopy -->
-  <circle cx="32" cy="18" r="15" class="halo" />
+  <!-- 1. Outer Open Arc -->
+  <path d="M 14.4 20.2 A 19.2 19.2 0 0 1 49.6 20.2" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 2. Parachute Plumes (7 radiating ribs) -->
-  <line x1="32" y1="28" x2="32" y2="6" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="21" y2="9" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="43" y2="9" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="12" y2="16" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="52" y2="16" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="7" y2="25" stroke-width="2" stroke-linecap="round" class="plume" />
-  <line x1="32" y1="28" x2="57" y2="25" stroke-width="2" stroke-linecap="round" class="plume" />
+  <!-- 2. Inner Hairline Echo Arc (auto-hidden below 36px) -->
+  <path d="M 22.4 28.2 A 11.2 11.2 0 0 1 41.6 28.2" stroke-linecap="round" class="mark-echo" />
 
-  <!-- 3. Curved Wind Canopy Line -->
-  <path d="M 7 25 Q 32 3 57 25" stroke-width="1.25" stroke-linecap="round" stroke-dasharray="2 3" class="plume" opacity="0.6" />
+  <!-- 3. Architectural Vertical Stem -->
+  <line x1="32" y1="15.4" x2="32" y2="47.4" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 4. Parachute Vertex Node -->
-  <circle cx="32" cy="28" r="2.5" class="accent" />
-
-  <!-- 5. Central Stalk (The True 2px Stem, 2.5px for 64px scale) -->
-  <line x1="32" y1="28" x2="32" y2="47" stroke-width="2" stroke-linecap="round" class="stem" />
-
-  <!-- 6. Teardrop Seed Core (Gold payload at bottom) -->
-  <path d="M 32 46 C 28.5 50, 28.5 56.5, 32 59.5 C 35.5 56.5, 35.5 50, 32 46 Z" class="seed" />
-  <circle cx="32" cy="52" r="1.5" fill="#FFFFFF" opacity="0.4" />
+  <!-- 4. Burnished Amber Seed Dot -->
+  <circle cx="32" cy="53" r="3.8" class="mark-seed" />
 </svg>
