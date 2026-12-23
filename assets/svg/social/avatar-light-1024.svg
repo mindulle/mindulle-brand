@@ -1,10 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
   <!-- Mindulle Social Avatar (Light) — Option 1: THE SINGLE SEED -->
   <rect width="1024" height="1024" fill="#FBF9F5" />
-  <g transform="translate(152, 149) scale(6)">
-    <path d="M 27 38 A 36 36 0 0 1 93 38" stroke="#161616" stroke-width="3.6" stroke-linecap="round" />
-    <path d="M 42 53 A 21 21 0 0 1 78 53" stroke="#161616" stroke-width="2.4" stroke-linecap="round" opacity="0.52" />
-    <line x1="60" y1="29" x2="60" y2="89" stroke="#161616" stroke-width="3.6" stroke-linecap="round" />
-    <circle cx="60" cy="99.5" r="6.75" fill="#B4690E" />
+  <g transform="translate(52, 10) scale(4.6)">
+    <!-- Calibrated outer open arc -->
+    <path d="M 38 92 A 66 66 0 0 1 162 92" stroke="#161616" stroke-width="3.2" stroke-linecap="round" />
+    <!-- Subtle inner hairline echo arc -->
+    <path d="M 59 87 A 44 44 0 0 1 141 87" stroke="#161616" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.52" />
+    <!-- 2px-proportioned architectural vertical stem -->
+    <line x1="100" y1="50" x2="100" y2="162" stroke="#161616" stroke-width="3.2" stroke-linecap="round" />
+    <!-- Burnished amber seed dot -->
+    <circle cx="100" cy="162" r="7.5" fill="#B4690E" />
   </g>
 </svg>

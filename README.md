@@ -47,7 +47,10 @@
 
 ## 🖨️ Stage 2 브랜드 에셋 & 터치포인트 파이프라인
 
-- **정규 인장 & 락업 벡터**: `assets/svg/brand/seals/` (`master-seal-light.svg`, `pilot-option2-classic-woodcut.svg`, `lockup-horizontal-light.svg`)
+- **정규 마스터 심볼 & 파비콘 (`THE SINGLE SEED`)**:
+  - `assets/svg/brand/` (`mindulle-symbol-master.svg`, `mindulle-symbol-dark.svg`, `mindulle-symbol-light.svg`, `mindulle-lockup-horizontal.svg`, `mindulle-lockup-vertical.svg`)
+  - `assets/svg/favicons/` (`favicon.svg`, `favicon-16.svg`, `favicon-32.svg`, `favicon-responsive.svg`)
+- **정규 인장 & 락업 벡터**: `assets/svg/brand/seals/` (`master-seal-light.svg`, `master-seal-dark.svg`, `pilot-option2-classic-woodcut.svg`, `lockup-horizontal-light.svg`)
 - **우드컷 보태니컬 에칭 모티프 (`currentColor`)**: `assets/svg/motifs/woodcut/` (`garden-botanical-etching.svg`, `motif-sprout.svg`, `motif-clock.svg`, `motif-pappus.svg`)
 - **촉각적 프린트 터치포인트 플레이트 (`1600×1200 PNG`)**: `assets/png/touchpoints/`
   - `touchpoint-a-stationery-suite.png` — 350gsm 코튼 스테이셔너리 & 블라인드 디보싱 인장 스위트 (중립 스튜디오 정체성, 개인 연락처 0%)

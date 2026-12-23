@@ -6,8 +6,8 @@
                 132,
                 132
             ],
-            "bytes": 9414,
-            "sha256": "8cda2e45c26fd313043d40e2a286007e9446bbcf12dea36ddc86fc4c5ba6ce79"
+            "bytes": 2293,
+            "sha256": "3b0abce33f3b00673ef9b14873cb78b6e69ec1bf39a37fb696b7bfdc5ad46aee"
         },
         {
             "file": "avatar-dark-1024-99designs-500.png",
@@ -15,8 +15,8 @@
                 500,
                 500
             ],
-            "bytes": 74832,
-            "sha256": "39555a4c8bb15973d7f929e508a073c1600437e2a436dab26e9bccd97ce6a419"
+            "bytes": 10634,
+            "sha256": "0c606fc3b8b32674166abfad8a02bbb9abf73a1cd0e36688733cac1bdd359af6"
         },
         {
             "file": "avatar-light-1024-loudsourcing-132.png",
@@ -24,8 +24,8 @@
                 132,
                 132
             ],
-            "bytes": 4660,
-            "sha256": "39eaf041600d9b79a21f3ecbe34ce818fa79279f0b8af1383d2b7f931a4e7106"
+            "bytes": 2244,
+            "sha256": "3468a0f61a8aa2a32bec05fd08a0c86ffcc5c79af62792aac0c86fedb1488b04"
         },
         {
             "file": "avatar-light-1024-99designs-500.png",
@@ -33,8 +33,8 @@
                 500,
                 500
             ],
-            "bytes": 21157,
-            "sha256": "4475c2a73d4392c374351ddd281df6a04085a6bfc3d7c522b75fe511fc55eaf1"
+            "bytes": 10409,
+            "sha256": "468b6f39b3bcc271998144967277ebbeeee9e5961133a0e1c63051ae80363394"
         },
         {
             "file": "99designs-2480x400.png",
@@ -42,8 +42,8 @@
                 2480,
                 400
             ],
-            "bytes": 116303,
-            "sha256": "46d34199fa8e466110b0dde485156091a93bb57b270650a38bb49be6090df80a"
+            "bytes": 42140,
+            "sha256": "b43f31085936efe392e05ec4bcec22720064e230f9d9c6c0d9d3a2c5e101fa96"
         },
         {
             "file": "behance-3200x410.png",
@@ -51,8 +51,8 @@
                 3200,
                 410
             ],
-            "bytes": 133530,
-            "sha256": "f50cf831f0c47c1258e41b4cf82e100e44c4cfa7f3cac7fb836436d289cc37c8"
+            "bytes": 44851,
+            "sha256": "6e7287ae9acdbb45370e6c5a2b0533bf8109619b854a0410cb65aa936dd074d3"
         },
         {
             "file": "dribbble-1600x1200.png",
@@ -60,8 +60,8 @@
                 1600,
                 1200
             ],
-            "bytes": 237290,
-            "sha256": "263b5eb6b420040cc67e8fce8b719957c73d9f5ee06d572ca1d9af35940aa34b"
+            "bytes": 78884,
+            "sha256": "1b153715029751b6dc34be643526aba2097308bc3d3dc8b21229bd3dca5a9b80"
         },
         {
             "file": "linkedin-1584x396.png",
@@ -69,8 +69,8 @@
                 1584,
                 396
             ],
-            "bytes": 97028,
-            "sha256": "e81a03cccb4998b66c7209a88f5a4d1c11145abee895a538cdc85bc2c073acb7"
+            "bytes": 40239,
+            "sha256": "090af7ca304511319a3a749d270eab907146b3526d407a77b3884022994f5b3b"
         },
         {
             "file": "loudsourcing-1920x240-light.png",
@@ -78,8 +78,8 @@
                 1920,
                 240
             ],
-            "bytes": 64846,
-            "sha256": "f687417752b6e73885e1089ac2ec91a350dc1b746aa46f0b3438c6921f5a9b85"
+            "bytes": 27073,
+            "sha256": "ae946736d796cb6f06f309e47aaf27c4a647d2bc2d63e090c517bb26a567b095"
         },
         {
             "file": "loudsourcing-1920x240.png",
@@ -87,8 +87,8 @@
                 1920,
                 240
             ],
-            "bytes": 65571,
-            "sha256": "c68f2ea2141b014be78b44d211832f90a504c7b014df0c9ad611492ba3ea18d9"
+            "bytes": 27979,
+            "sha256": "2da2b44298d3f14911e49b3bcd4f51003f999b33dba202912124e1852b0ba7b0"
         },
         {
             "file": "x-1500x500.png",
@@ -96,8 +96,8 @@
                 1500,
                 500
             ],
-            "bytes": 113157,
-            "sha256": "fb169c6a7f4e78270f78b5cfa7e4e03c48b7efc045d273dac2f9c70f266509be"
+            "bytes": 45308,
+            "sha256": "80dec1996cc2e3b2584e2d7fdf4c7c30d96f83d166f73dc49423b5e86d590e3e"
         }
     ]
 }

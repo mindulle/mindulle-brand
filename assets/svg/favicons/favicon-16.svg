@@ -15,12 +15,12 @@
     .mark-seed { fill: var(--seed); }
   </style>
 
-  <!-- 1. Outer Open Arc -->
-  <path d="M 2.5 5.5 A 6 6 0 0 1 13.5 5.5" stroke-width="1.75" stroke-linecap="round" class="mark-ink" />
+  <!-- 1. Calibrated Outer Open Arc -->
+  <path d="M 2.5 7.2 A 6 6 0 0 1 13.5 7.2" stroke-width="1.65" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 2. Vertical Stem -->
-  <line x1="8" y1="4.5" x2="8" y2="10.2" stroke-width="1.75" stroke-linecap="round" class="mark-ink" />
+  <!-- 2. Architectural Vertical Stem (apex to seed center) -->
+  <line x1="8" y1="3.8" x2="8" y2="12.8" stroke-width="1.65" stroke-linecap="round" class="mark-ink" />
 
   <!-- 3. Burnished Amber Seed Dot -->
-  <circle cx="8" cy="13.6" r="1.65" class="mark-seed" />
+  <circle cx="8" cy="12.8" r="1.85" class="mark-seed" />
 </svg>

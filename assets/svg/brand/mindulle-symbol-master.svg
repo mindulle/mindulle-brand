@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
   <!-- Mindulle Master Symbol — Option 1: THE SINGLE SEED (120x120 Canonical Grid) -->
+  <!-- Synced to sonagi-portfolio master-symbol-dark.svg (scale 0.6, 2px true stem) -->
   <style>
     :root {
       --ink: #161616;
@@ -14,19 +15,19 @@
       }
     }
     .mark-ink { stroke: var(--ink); }
-    .mark-echo { stroke: var(--ink); opacity: var(--echo-opacity); }
+    .mark-echo { stroke: var(--ink); stroke-opacity: var(--echo-opacity); }
     .mark-seed { fill: var(--seed); }
   </style>
 
-  <!-- 1. Outer Open Arc (Parachute Canopy) -->
-  <path d="M 27 38 A 36 36 0 0 1 93 38" stroke-width="3.6" stroke-linecap="round" class="mark-ink" />
+  <!-- Calibrated outer open arc -->
+  <path d="M 22.8 55.2 A 39.6 39.6 0 0 1 97.2 55.2" stroke-width="2" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 2. Inner Hairline Echo Arc -->
-  <path d="M 42 53 A 21 21 0 0 1 78 53" stroke-width="2.4" stroke-linecap="round" class="mark-echo" />
+  <!-- Subtle inner hairline echo arc -->
+  <path d="M 35.4 52.2 A 26.4 26.4 0 0 1 84.6 52.2" stroke-width="1" stroke-linecap="round" class="mark-echo" />
 
-  <!-- 3. Architectural Vertical Stem -->
-  <line x1="60" y1="29" x2="60" y2="89" stroke-width="3.6" stroke-linecap="round" class="mark-ink" />
+  <!-- 2px architectural vertical stem -->
+  <line x1="60" y1="30" x2="60" y2="97.2" stroke-width="2" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 4. Burnished Amber Seed Dot -->
-  <circle cx="60" cy="99.5" r="6.75" class="mark-seed" />
+  <!-- Burnished amber seed dot -->
+  <circle cx="60" cy="97.2" r="4.5" class="mark-seed" />
 </svg>
