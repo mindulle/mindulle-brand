@@ -18,7 +18,7 @@
       }
     }
     .mark-ink { stroke: var(--ink-primary); }
-    .mark-echo { stroke: var(--ink-primary); opacity: var(--echo-opacity); }
+    .mark-echo { stroke: var(--ink-primary); stroke-opacity: var(--echo-opacity); }
     .mark-seed { fill: var(--seed-color); }
     .divider { stroke: var(--divider-color); stroke-width: 1.25px; }
     .text-main {
@@ -37,12 +37,12 @@
     }
   </style>
 
-  <!-- 1. Top Centered Symbol: THE SINGLE SEED -->
-  <g transform="translate(100, 46)">
-    <path d="M -22 -16 A 24 24 0 0 1 22 -16" stroke-width="2.4" stroke-linecap="round" class="mark-ink" />
-    <path d="M -12 -6 A 14 14 0 0 1 12 -6" stroke-width="1.6" stroke-linecap="round" class="mark-echo" />
-    <line x1="0" y1="-22" x2="0" y2="18" stroke-width="2.4" stroke-linecap="round" class="mark-ink" />
-    <circle cx="0" cy="25" r="4.5" class="mark-seed" />
+  <!-- 1. Top Centered Symbol: THE SINGLE SEED (calibrated 200x200 geometry scaled to 0.44) -->
+  <g transform="translate(56, -2) scale(0.44)">
+    <path d="M 38 92 A 66 66 0 0 1 162 92" stroke-width="4.5" stroke-linecap="round" class="mark-ink" />
+    <path d="M 59 87 A 44 44 0 0 1 141 87" stroke-width="2.1" stroke-linecap="round" class="mark-echo" />
+    <line x1="100" y1="50" x2="100" y2="162" stroke-width="4.5" stroke-linecap="round" class="mark-ink" />
+    <circle cx="100" cy="162" r="8.5" class="mark-seed" />
   </g>
 
   <!-- 2. Horizontal Hairline Divider -->

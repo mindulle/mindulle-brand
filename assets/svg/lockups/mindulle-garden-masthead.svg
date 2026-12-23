@@ -5,15 +5,17 @@
       --ink-primary: #161616;
       --ink-secondary: #57534E;
       --ink-hairline: #D6D3CD;
-      --gold-accent: #D97706;
+      --gold-accent: #B4690E;
+      --echo-opacity: 0.52;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg-color: #12100E;
-        --ink-primary: #F7EEEC;
+        --bg-color: #090B10;
+        --ink-primary: #F5F0E6;
         --ink-secondary: #A8A29E;
         --ink-hairline: #383431;
-        --gold-accent: #F59E0B;
+        --gold-accent: #FFC852;
+        --echo-opacity: 0.48;
       }
     }
     .masthead-bg { fill: var(--bg-color); }
@@ -22,8 +24,9 @@
     .ink-meta { fill: var(--ink-secondary); font-family: "JetBrains Mono", monospace; }
     .hairline-thin { stroke: var(--ink-hairline); stroke-width: 1px; }
     .hairline-thick { stroke: var(--ink-primary); stroke-width: 2px; }
+    .mark-ink { stroke: var(--ink-primary); }
+    .mark-echo { stroke: var(--ink-primary); stroke-opacity: var(--echo-opacity); }
     .gold-fill { fill: var(--gold-accent); }
-    .gold-stroke { stroke: var(--gold-accent); }
   </style>
 
   <!-- Newsprint Paper Background -->
@@ -34,25 +37,19 @@
   <line x1="32" y1="24" x2="768" y2="24" class="hairline-thin" />
 
   <!-- 2. Top Editorial Meta Line -->
-  <text x="32" y="38" font-size="10" font-weight="600" letter-spacing="0.15em" class="ink-meta">VOL. 01 • ISSUE 01</text>
+  <text x="32" y="38" font-size="10" font-weight="600" letter-spacing="0.15em" class="ink-meta">VOL. 01 · ISSUE 01</text>
   <text x="400" y="38" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0.25em" class="ink-text">M I N D U L L E   A T E L I E R</text>
-  <text x="768" y="38" text-anchor="end" font-size="10" font-weight="600" letter-spacing="0.15em" class="ink-meta">EST. 2026 • WINTER&apos;S END</text>
+  <text x="768" y="38" text-anchor="end" font-size="10" font-weight="600" letter-spacing="0.15em" class="ink-meta">EST. 2026 · WINTER&apos;S END</text>
 
   <!-- 3. Sub-divider below meta -->
   <line x1="32" y1="46" x2="768" y2="46" class="hairline-thin" />
 
-  <!-- 4. Centerpiece Symbol Mark (Scaled 32px) -->
-  <g transform="translate(48, 66)">
-    <!-- 2px Axis Stem -->
-    <line x1="16" y1="16" x2="16" y2="44" stroke-width="2" stroke-linecap="round" stroke="var(--ink-primary)" />
-    <!-- Sail Curve -->
-    <path d="M 6 18 C 6 8, 14 3, 26 10" stroke-width="2" stroke-linecap="round" stroke="var(--ink-primary)" />
-    <!-- Seed Rays -->
-    <line x1="16" y1="12" x2="16" y2="6" stroke-width="2" stroke-linecap="round" class="gold-stroke" />
-    <line x1="16" y1="12" x2="22" y2="8" stroke-width="2" stroke-linecap="round" class="gold-stroke" />
-    <line x1="16" y1="12" x2="10" y2="8" stroke-width="2" stroke-linecap="round" class="gold-stroke" />
-    <!-- Seed Core -->
-    <circle cx="16" cy="12" r="3.5" class="gold-fill" />
+  <!-- 4. Centerpiece Symbol Mark: Option 1 THE SINGLE SEED -->
+  <g transform="translate(46, 62) scale(0.28)">
+    <path d="M 38 92 A 66 66 0 0 1 162 92" stroke-width="6.5" stroke-linecap="round" class="mark-ink" />
+    <path d="M 59 87 A 44 44 0 0 1 141 87" stroke-width="3" stroke-linecap="round" class="mark-echo" />
+    <line x1="100" y1="50" x2="100" y2="162" stroke-width="6.5" stroke-linecap="round" class="mark-ink" />
+    <circle cx="100" cy="162" r="9.5" class="gold-fill" />
   </g>
 
   <!-- 5. Main Title: MINDULLE GARDEN (The Broadsheet Masthead) -->

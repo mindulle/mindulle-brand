@@ -1,26 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
-  <!-- Mindulle Favicon 32 — Option 1: THE SINGLE SEED (Optically Thickened, 3-Element Core) -->
+  <!-- Mindulle Favicon 32 — Option 1: THE SINGLE SEED (Calibrated Open Arc + Echo + 2px Stem + Burnished Amber Seed) -->
   <style>
     :root {
       --ink: #161616;
       --seed: #B4690E;
+      --echo-opacity: 0.48;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --ink: #F5F0E6;
         --seed: #FFC852;
+        --echo-opacity: 0.45;
       }
     }
     .mark-ink { stroke: var(--ink); }
+    .mark-echo { stroke: var(--ink); stroke-opacity: var(--echo-opacity); }
     .mark-seed { fill: var(--seed); }
   </style>
 
-  <!-- 1. Outer Open Arc -->
-  <path d="M 5.5 11.2 A 11.5 11.5 0 0 1 26.5 11.2" stroke-width="2.8" stroke-linecap="round" class="mark-ink" />
+  <!-- 1. Calibrated Outer Open Arc -->
+  <path d="M 5.4 14.6 A 11.4 11.4 0 0 1 26.6 14.6" stroke-width="2.2" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 2. Vertical Stem -->
-  <line x1="16" y1="8.8" x2="16" y2="21.2" stroke-width="2.8" stroke-linecap="round" class="mark-ink" />
+  <!-- 2. Subtle Inner Hairline Echo Arc -->
+  <path d="M 9.2 13.8 A 7.4 7.4 0 0 1 22.8 13.8" stroke-width="1.1" stroke-linecap="round" class="mark-echo" />
 
-  <!-- 3. Burnished Amber Seed Dot -->
-  <circle cx="16" cy="26.5" r="2.8" class="mark-seed" />
+  <!-- 3. Architectural Vertical Stem (apex to seed center) -->
+  <line x1="16" y1="7.4" x2="16" y2="25.8" stroke-width="2.2" stroke-linecap="round" class="mark-ink" />
+
+  <!-- 4. Burnished Amber Seed Dot -->
+  <circle cx="16" cy="25.8" r="2.75" class="mark-seed" />
 </svg>

@@ -4,33 +4,33 @@
     :root {
       --ink: #161616;
       --seed: #B4690E;
-      --echo-opacity: 0.52;
+      --echo-opacity: 0.50;
     }
     @media (prefers-color-scheme: dark) {
       :root {
         --ink: #F5F0E6;
         --seed: #FFC852;
-        --echo-opacity: 0.48;
+        --echo-opacity: 0.46;
       }
     }
-    .mark-ink { stroke: var(--ink); stroke-width: 2.4; }
-    .mark-echo { stroke: var(--ink); stroke-width: 1.5; opacity: var(--echo-opacity); }
+    .mark-ink { stroke: var(--ink); stroke-width: 2.2; }
+    .mark-echo { stroke: var(--ink); stroke-width: 1.1; stroke-opacity: var(--echo-opacity); }
     .mark-seed { fill: var(--seed); }
     @media (max-width: 36px) {
-      .mark-ink { stroke-width: 3.8; }
+      .mark-ink { stroke-width: 3.6; }
       .mark-echo { display: none; }
     }
   </style>
 
-  <!-- 1. Outer Open Arc -->
-  <path d="M 14.4 20.2 A 19.2 19.2 0 0 1 49.6 20.2" stroke-linecap="round" class="mark-ink" />
+  <!-- 1. Calibrated Outer Open Arc -->
+  <path d="M 12.2 29.4 A 21.1 21.1 0 0 1 51.8 29.4" stroke-linecap="round" class="mark-ink" />
 
-  <!-- 2. Inner Hairline Echo Arc (auto-hidden below 36px) -->
-  <path d="M 22.4 28.2 A 11.2 11.2 0 0 1 41.6 28.2" stroke-linecap="round" class="mark-echo" />
+  <!-- 2. Subtle Inner Hairline Echo Arc (auto-hidden below 36px) -->
+  <path d="M 18.9 27.8 A 14.1 14.1 0 0 1 45.1 27.8" stroke-linecap="round" class="mark-echo" />
 
-  <!-- 3. Architectural Vertical Stem -->
-  <line x1="32" y1="15.4" x2="32" y2="47.4" stroke-linecap="round" class="mark-ink" />
+  <!-- 3. Architectural Vertical Stem (apex to seed center) -->
+  <line x1="32" y1="16" x2="32" y2="51.8" stroke-linecap="round" class="mark-ink" />
 
   <!-- 4. Burnished Amber Seed Dot -->
-  <circle cx="32" cy="53" r="3.8" class="mark-seed" />
+  <circle cx="32" cy="51.8" r="3.6" class="mark-seed" />
 </svg>

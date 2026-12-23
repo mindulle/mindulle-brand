@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160" fill="none">
-  <!-- Mindulle Seal Horizontal Lockup (Light) — Option 1 + Option 2 Open Dial Harmony -->
+  <!-- Mindulle Seal Horizontal Lockup (Light) — Option 1 (THE SINGLE SEED) + Option 2 (OPEN DIAL) -->
   <defs>
     <style>
       .seal-lockup-title {
@@ -39,12 +39,12 @@
     <!-- 8th Escaping Burnished Amber Axis (-45 deg) -->
     <line x1="24.75" y1="-24.75" x2="35.36" y2="-35.36" stroke="#B4690E" stroke-width="2" stroke-linecap="round" />
     <circle cx="38.89" cy="-38.89" r="2.4" fill="#B4690E" />
-    <!-- Centered Option 1 Mark -->
-    <g transform="translate(0, 1) scale(0.76)">
-      <path d="M -22 -16 A 24 24 0 0 1 22 -16" stroke="#161616" stroke-width="2.5" stroke-linecap="round" />
-      <path d="M -12 -6 A 14 14 0 0 1 12 -6" stroke="#161616" stroke-width="1.5" stroke-linecap="round" opacity="0.52" />
-      <line x1="0" y1="-22" x2="0" y2="18" stroke="#161616" stroke-width="2.5" stroke-linecap="round" />
-      <circle cx="0" cy="25" r="4.5" fill="#B4690E" />
+    <!-- Centered Option 1 Mark: THE SINGLE SEED -->
+    <g transform="translate(-44, -48) scale(0.44)">
+      <path d="M 38 92 A 66 66 0 0 1 162 92" stroke="#161616" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M 59 87 A 44 44 0 0 1 141 87" stroke="#161616" stroke-width="2.1" stroke-linecap="round" stroke-opacity="0.52" />
+      <line x1="100" y1="50" x2="100" y2="162" stroke="#161616" stroke-width="4.5" stroke-linecap="round" />
+      <circle cx="100" cy="162" r="8.2" fill="#B4690E" />
     </g>
   </g>
 
@@ -53,5 +53,5 @@
 
   <!-- Wordmark Suite -->
   <text x="202" y="82" class="seal-lockup-title">MINDULLE <tspan fill="#B4690E">STUDIO</tspan></text>
-  <text x="204" y="112" class="seal-lockup-sub">ATELIER &amp; GARDEN · EST. 2026</text>
+  <text x="204" y="112" class="seal-lockup-sub">THE SINGLE SEED · EST. 2026</text>
 </svg>
